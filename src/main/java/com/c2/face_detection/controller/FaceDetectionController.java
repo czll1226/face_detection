@@ -12,7 +12,7 @@ import java.io.File;
 @RequestMapping("/face")
 @RestController
 public class FaceDetectionController {
-    @GetMapping("/detect")
+    @PostMapping("/detect")
     public boolean detect(@RequestParam("file") MultipartFile file) throws Exception {
 //
         // 临时文件
